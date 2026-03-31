@@ -31,7 +31,7 @@ def carregar_dados_postgresql(df_limpo: pl.DataFrame, uri_conexao: str, nome_tab
 # === Execução Integrada (Pipeline ETL Completo) ===
 if __name__ == "__main__":
     # 0. Definição de Variáveis de Ambiente e Conexão
-    CAMINHO_BD_ORIGEM = r"C:\dados\banco_legado.accdb"
+    CAMINHO_BD_ORIGEM = r"C:"
     TABELA_ORIGEM = "tabela_suja"
     TABELA_DESTINO = "stg_lotacao_limpa"
     

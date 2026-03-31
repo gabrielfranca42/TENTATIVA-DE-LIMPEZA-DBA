@@ -72,7 +72,7 @@ def analisar_cardinalidade(df: pl.DataFrame) -> pl.DataFrame:
 # === Execução Integrada (Pipeline ETL) ===
 if __name__ == "__main__":
     # Parâmetros de Origem
-    CAMINHO_BD = r"C:\dados\banco_legado.accdb"
+    CAMINHO_BD = r""
     NOME_TABELA = "tabela_suja"
     
     # 1. Extract
